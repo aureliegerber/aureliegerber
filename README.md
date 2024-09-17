@@ -18,7 +18,7 @@
 ## About Me
 
 - 😉 I’m Aurélie Gerber
-- 👩‍💻 I work as a junior web developer
+- 👩‍💻 I work as a web developer
 - 🌿 I specialize in eco-conception
 - ⛰️ Respect for life in all its forms and sobriety have been at the heart of my life for many years.
 I wanted to give meaning to my programming skills acquired in my mathematics course by working for the digital and ecological transition. That's why I develop today eco-responsible websites.
