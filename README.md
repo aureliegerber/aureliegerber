@@ -1,7 +1,3 @@
-<div id="header" align="center">
-  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/>
-</div>
-<br>
 <div id="badges" align="center">
   <a href="https://www.linkedin.com/in/aurelie-gerber/">
     <img src="https://img.shields.io/badge/Aurélie Gerber-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
@@ -17,14 +13,16 @@
 
 ## About Me
 
-- 😉 I’m Aurélie Gerber
-- 👩‍💻 I work as a web developer
-- 🌿 I specialize in eco-conception
-- ⛰️ Respect for life in all its forms and sobriety have been at the heart of my life for many years.
-I wanted to give meaning to my programming skills acquired in my mathematics course by working for the digital and ecological transition. That's why I develop today eco-responsible websites.
-- 📫 How to reach me <a href="https://www.linkedin.com/in/aurelie-gerber/">
-    <img src="https://img.shields.io/badge/Aurélie-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
+- I’m Aurélie Gerber
+- I work as a web developer
+- I specialize in eco-conception and accessibility
+- I carry out accessibility audits based on the RGAA (French accessibility standard)
+- I follow the Opquast web quality rules
+
+Respect for life in all its forms and sobriety have been at the heart of my life for many years.
+I wanted to give meaning to the programming skills I acquired during my mathematics studies by working for the digital and ecological transition. That's why today I develop eco-responsible websites.
+
+Website : [SloWebCréation](https://slowebcreation.fr)
 
 ## Languages and Tools
 <div>
